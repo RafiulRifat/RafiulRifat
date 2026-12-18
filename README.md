@@ -1,0 +1,34 @@
+![Rafiul Siddique • Android and web developer in Dhaka, Bangladesh](./dhaka.png)
+
+[Portfolio](https://rafiulrifat.github.io/)　·　[LinkedIn](https://www.linkedin.com/in/rafiul-siddique-1202803b3/)
+
+I build Android and web apps for everyday tasks, from chatting in Bangla to arranging a recycling pickup in Dhaka.
+
+I study computer science and engineering at **Ahsanullah University of Science and Technology**. I’m open to **Android and software engineering roles**.
+
+## Selected projects
+
+**[Kotha Barta](https://github.com/RafiulRifat/Chatting-App)**　·　Flutter, Dart, Firebase  
+A messaging app for conversations in Bangla and English. I [sort both user IDs](https://github.com/RafiulRifat/Chatting-App/blob/main/lib/models/thread.dart) so either person can start a chat and both end up in the same thread.  
+[Open live chat ↗](https://kotha-barta-rafiul79.web.app/)　·　[Try without an account](https://kotha-barta-rafiul79.web.app/demo/)
+
+**[QuickStay](https://github.com/RafiulRifat/QuickStay)**　·　Laravel, PostgreSQL, PHPUnit  
+A hotel booking demo for Dhaka. I [check availability across the entire stay](https://github.com/RafiulRifat/QuickStay/blob/codex/quickstay-bd/app/Services/Stay.php) and use a unique room-and-date key to prevent double bookings.  
+[Explore the hotel ↗](https://quickstay-bd.vercel.app/)
+
+**[Green Cycle](https://github.com/RafiulRifat/Green-Cycle---A-Community-Waste-Recycle-Platform)**　·　C#, ASP.NET MVC, Entity Framework, SQL Server  
+A recycling pickup pilot for Dhaka. I worked on collector assignments and [tested who can see a pickup address](https://github.com/RafiulRifat/Green-Cycle---A-Community-Waste-Recycle-Platform/blob/main/tests/ControllerSql.cs) before, during and after collection.  
+[Estimate a pickup ↗](https://greencycle-bd.tryasp.net/)
+
+**[Hoymz Estate Corp](https://github.com/RafiulRifat/Hoymz-Estate-Corp)**　·　React, Node.js, Express, MongoDB  
+I built property search and REST endpoints for saving listings and scheduling visits.  
+[Browse properties ↗](https://hoymz-estate-corp-black.vercel.app/)
+
+## Android development
+
+I’ve worked on Android application features and maintenance at **Mandy Dental College & Hospital**. I use Java, XML layouts, MVVM, SQLite and Firebase, and I’m building my skills in Kotlin, Jetpack Compose and Room.
+
+## Research
+
+Which search method finds the most relevant Bangla passages for a question? My undergraduate thesis compares **sparse, dense and hybrid retrieval** in Bangla retrieval-augmented generation systems.
+

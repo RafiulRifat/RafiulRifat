@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<title>Rafiul Siddique — Android and web developer in Dhaka, Bangladesh</title>
+<defs>
+<linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#395877"/><stop offset=".36" stop-color="#bf8182"/><stop offset=".72" stop-color="#ffbb75"/></linearGradient>
+<linearGradient id="veil"><stop stop-color="#0a1e2c" offset=".35"/><stop stop-color="#0a1e2c" offset=".62" stop-opacity="0"/></linearGradient>
+<linearGradient id="lake" x2="0" y2="1"><stop stop-color="#38647a"/><stop offset="1" stop-color="#122d41"/></linearGradient>
+<clipPath id="frame"><rect width="1200" height="320" rx="23"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="320" fill="url(#dusk)"/>
+<circle cx="1020" cy="121" r="85" fill="#ffdb91" opacity=".13"/><circle cx="1020" cy="121" r="60" fill="#ffe4a9"/>
+<path d="M650 112h150m-116 6h44m291-9h148m-92-8h95m-337-39h90m-60-7h86" stroke="#ffdcc2" opacity=".42" stroke-width="2"/>
+<g fill="none" stroke="#162b3d" stroke-width="3" stroke-linecap="round"><path d="M773 73q10 0 15 9 6-11 20-13m-78 21q7-1 12 6 5-8 13-9m58-36q6 0 10 5 5-7 12-7"/></g>
+<g fill="#423e54" opacity=".52"><path d="M530 230v-18h22v18z"/><path d="M551 230v-55h22v55z"/><path d="M572 230v-92h22v92z"/><path d="M593 230v-49h22v49z"/><path d="M614 230v-86h22v86z"/><path d="M635 230v-43h22v43z"/><path d="M656 230v-80h22v80z"/><path d="M677 230v-37h22v37z"/><path d="M698 230v-74h22v74z"/><path d="M719 230v-31h22v31z"/><path d="M740 230v-68h22v68z"/><path d="M761 230v-25h22v25z"/><path d="M782 230v-62h22v62z"/><path d="M803 230v-19h22v19z"/><path d="M824 230v-56h22v56z"/><path d="M845 230v-93h22v93z"/><path d="M866 230v-50h22v50z"/><path d="M887 230v-87h22v87z"/><path d="M908 230v-44h22v44z"/><path d="M929 230v-81h22v81z"/><path d="M950 230v-38h22v38z"/><path d="M971 230v-75h22v75z"/><path d="M992 230v-32h22v32z"/><path d="M1013 230v-69h22v69z"/><path d="M1034 230v-26h22v26z"/><path d="M1055 230v-63h22v63z"/><path d="M1076 230v-20h22v20z"/><path d="M1097 230v-57h22v57z"/><path d="M1118 230v-94h22v94z"/><path d="M1139 230v-51h22v51z"/><path d="M1160 230v-88h22v88z"/><path d="M1181 230v-45h22v45z"/><path d="M1202 230v-82h22v82z"/><path d="M1223 230v-39h22v39z"/><path d="M1244 230v-76h22v76z"/></g>
+<rect y="234" width="1200" height="86" fill="url(#lake)"/>
+<g id="assembly">
+<path fill="#142e3d" d="M695 233v-58h57v-24h56v-22h39v-15h91v14h42v26h61v20h54v62z"/>
+<path fill="#e7a875" d="M723 232v-56h47v56zm64 0v-85h53v85zm59 0V122h78v110zm111 0v-86h51v86zm65 0v-57h52v57z"/>
+<path fill="#a66052" d="M770 176l17-14v70h-17zm70-29 6-25v110h-6zm84-25 33 17v93h-33zm84 24 14 17v69h-14zm66 29 17 17v40h-17z"/>
+<path fill="#112c3b" d="M850 200l35-67 34 67zm-51 32v-35l14-37 15 37v35zm170 0v-35l14-37 14 37v35zm-238-14 15-32 15 32zm303 0 15-32 15 32z"/>
+<path fill="#132935" d="M834 233v-25h101v25z"/><path fill="#e5a273" d="M839 233v-21h91v21z"/>
+<path fill="#102a39" d="M849 233v-14h71v14zm83-97 14 8v46l-14-5z"/>
+<g fill="#112b3a"><circle cx="813" cy="186" r="18"/><circle cx="983" cy="186" r="18"/><circle cx="884" cy="172" r="18"/></g>
+<path fill="#efb385" d="M818 190h-6v42h6zm169 0h-6v42h6z"/>
+<path d="M725 183h44m18-29h53m7-22h76m34 22h51m14 28h52" stroke="#fed49d" opacity=".75"/>
+<path d="M719 232h367" stroke="#071f2e" stroke-width="7"/></g>
+<use href="#assembly" transform="translate(0 376) scale(1 -.60)" opacity=".24"/>
+<g fill="#0b2533"><circle cx="500" cy="231" r="10"/><circle cx="513" cy="228" r="13"/><circle cx="526" cy="225" r="16"/><circle cx="539" cy="222" r="19"/><circle cx="552" cy="219" r="22"/><circle cx="565" cy="231" r="25"/><circle cx="578" cy="228" r="10"/><circle cx="591" cy="225" r="13"/><circle cx="604" cy="222" r="16"/><circle cx="617" cy="219" r="19"/><circle cx="630" cy="231" r="22"/><circle cx="643" cy="228" r="25"/><circle cx="656" cy="225" r="10"/><circle cx="669" cy="222" r="13"/><circle cx="682" cy="219" r="16"/><circle cx="695" cy="231" r="19"/><circle cx="708" cy="228" r="22"/><circle cx="721" cy="225" r="25"/><circle cx="1070" cy="222" r="10"/><circle cx="1080" cy="219" r="13"/><circle cx="1090" cy="231" r="16"/><circle cx="1100" cy="228" r="19"/><circle cx="1110" cy="225" r="22"/><circle cx="1120" cy="222" r="25"/><circle cx="1130" cy="219" r="10"/><circle cx="1140" cy="231" r="13"/><circle cx="1150" cy="228" r="16"/><circle cx="1160" cy="225" r="19"/><circle cx="1170" cy="222" r="22"/><circle cx="1180" cy="219" r="25"/><circle cx="1190" cy="231" r="10"/><circle cx="1200" cy="228" r="13"/><circle cx="1210" cy="225" r="16"/><circle cx="1220" cy="222" r="19"/><circle cx="1230" cy="219" r="22"/><circle cx="1240" cy="231" r="25"/><rect y="231" width="1200" height="7"/></g>
+<g stroke="#fcc286" stroke-width="2" opacity=".49"><path d="M610 245h7"/><path d="M687 274h12"/><path d="M764 303h17"/><path d="M841 263h22"/><path d="M918 292h27"/><path d="M995 252h32"/><path d="M1072 281h37"/><path d="M1149 310h42"/><path d="M658 270h7"/><path d="M735 299h12"/><path d="M812 259h17"/><path d="M889 288h22"/><path d="M966 248h27"/><path d="M1043 277h32"/><path d="M1120 306h37"/><path d="M629 266h42"/><path d="M706 295h7"/><path d="M783 255h12"/><path d="M860 284h17"/><path d="M937 313h22"/><path d="M1014 273h27"/><path d="M1091 302h32"/><path d="M1168 262h37"/><path d="M677 291h42"/><path d="M754 251h7"/><path d="M831 280h12"/><path d="M908 309h17"/><path d="M985 269h22"/><path d="M1062 298h27"/><path d="M1139 258h32"/><path d="M648 287h37"/><path d="M725 247h42"/><path d="M802 276h7"/><path d="M879 305h12"/><path d="M956 265h17"/><path d="M1033 294h22"/><path d="M1110 254h27"/><path d="M619 283h32"/><path d="M696 312h37"/><path d="M773 272h42"/><path d="M850 301h7"/><path d="M927 261h12"/><path d="M1004 290h17"/><path d="M1081 250h22"/><path d="M1158 279h27"/><path d="M667 308h32"/><path d="M744 268h37"/></g>
+<path d="M1080 274q46 12 88-2l-14 12h-61zM1120 279v-23l23 19z" fill="#0b2230"/>
+<rect width="1200" height="320" fill="url(#veil)"/>
+<g font-family="Segoe UI,Arial,sans-serif"><g fill="#87e5d4" font-family="Consolas,monospace" font-size="20" letter-spacing="2"><path d="M59 80l-10 9 10 9m21-18 10 9-10 9m-7-22-7 26" stroke="#87e5d4" stroke-width="3" fill="none"/><text x="109" y="96">DHAKA, BANGLADESH</text></g>
+<text x="46" y="179" font-size="72" font-weight="700" letter-spacing="-3" fill="#fffaf3">Rafiul Siddique</text>
+<text x="50" y="236" font-size="31" fill="#d6e4eb">Android &amp; web developer</text></g></g></svg>
