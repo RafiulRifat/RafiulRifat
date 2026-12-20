@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
-<title>Rafiul Siddique — Android and web developer in Dhaka, Bangladesh</title>
+<title>Rafiul Siddique — Software Engineer in Dhaka, Bangladesh</title>
 <defs>
 <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#395877"/><stop offset=".36" stop-color="#bf8182"/><stop offset=".72" stop-color="#ffbb75"/></linearGradient>
 <linearGradient id="veil"><stop stop-color="#0a1e2c" offset=".35"/><stop stop-color="#0a1e2c" offset=".62" stop-opacity="0"/></linearGradient>
@@ -30,4 +30,4 @@
 <rect width="1200" height="320" fill="url(#veil)"/>
 <g font-family="Segoe UI,Arial,sans-serif"><g fill="#87e5d4" font-family="Consolas,monospace" font-size="20" letter-spacing="2"><path d="M59 80l-10 9 10 9m21-18 10 9-10 9m-7-22-7 26" stroke="#87e5d4" stroke-width="3" fill="none"/><text x="109" y="96">DHAKA, BANGLADESH</text></g>
 <text x="46" y="179" font-size="72" font-weight="700" letter-spacing="-3" fill="#fffaf3">Rafiul Siddique</text>
-<text x="50" y="236" font-size="31" fill="#d6e4eb">Android &amp; web developer</text></g></g></svg>
+<text x="50" y="236" font-size="31" fill="#d6e4eb">Software Engineer</text></g></g></svg>

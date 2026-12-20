@@ -1,8 +1,8 @@
-![Rafiul Siddique • Android and web developer in Dhaka, Bangladesh](./dhaka.png)
+![Rafiul Siddique • Software Engineer in Dhaka, Bangladesh](./dhaka.png)
 
 [Portfolio](https://rafiulrifat.github.io/)　·　[LinkedIn](https://www.linkedin.com/in/rafiul-siddique-1202803b3/)
 
-I build Android and web apps for everyday tasks, from chatting in Bangla to arranging a recycling pickup in Dhaka.
+I’m a **Software Engineer** based in Dhaka, Bangladesh. I build Android apps and full-stack web applications, from real-time chat to hotel booking systems.
 
 I study computer science and engineering at **Ahsanullah University of Science and Technology**. I’m open to **Android and software engineering roles**.
 
@@ -21,7 +21,7 @@ A recycling pickup pilot for Dhaka. I worked on collector assignments and [teste
 [Estimate a pickup ↗](https://greencycle-bd.tryasp.net/)
 
 **[Hoymz Estate Corp](https://github.com/RafiulRifat/Hoymz-Estate-Corp)**　·　React, Node.js, Express, MongoDB  
-I built property search and REST endpoints for saving listings and scheduling visits.  
+I built property search and [tour scheduling](https://github.com/RafiulRifat/Hoymz-Estate-Corp/blob/main/server/routes/tours.js). MongoDB transactions keep the original appointment intact if a new time is unavailable.<br>
 [Browse properties ↗](https://hoymz-estate-corp-black.vercel.app/)
 
 ## Android development
