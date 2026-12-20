@@ -26,7 +26,11 @@ I built property search and [tour scheduling](https://github.com/RafiulRifat/Hoy
 
 ## Android development
 
-I’ve worked on Android application features and maintenance at **Mandy Dental College & Hospital**. I use Java, XML layouts, MVVM, SQLite and Firebase, and I’m building my skills in Kotlin, Jetpack Compose and Room.
+**Software Developer (Project-Based)** at **Mandy Dental College & Hospital**, October 2025 – October 2026
+
+I developed and maintained Android features in Kotlin, managed application data and tested bug fixes.
+
+I use Java, XML layouts, MVVM, SQLite and Firebase, and I’m building my skills in Kotlin, Jetpack Compose and Room.
 
 ## Research
 
