@@ -30,7 +30,18 @@ I built property search and [tour scheduling](https://github.com/RafiulRifat/Hoy
 
 I developed and maintained Android features in Kotlin, managed application data and tested bug fixes.
 
-I use Java, XML layouts, MVVM, SQLite and Firebase, and I’m building my skills in Kotlin, Jetpack Compose and Room.
+## Technical skills
+
+| Area | Skills |
+| --- | --- |
+| **Languages** | Kotlin, Java, C++, Python, Dart, JavaScript, PHP, C# |
+| **Fundamentals** | Data structures and algorithms (DSA), OOP, DBMS, SOLID principles |
+| **Android** | Android Studio, XML layouts, MVVM, REST API integration |
+| **Libraries (basic)** | Jetpack Compose, Retrofit, Room, Kotlin Coroutines |
+| **Cross-platform & web** | Flutter, React, Node.js, Laravel, ASP.NET MVC |
+| **Databases & services** | SQLite, PostgreSQL, SQL Server, MongoDB, Firebase |
+| **Testing & debugging** | Unit testing with PHPUnit, API testing with Postman |
+| **Tools & platforms** | Git, GitHub, Docker, Linux |
 
 ## Research
 
